@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shipwreck": {
+      "type": "streamable-http",
+      "url": "https://YOUR-VERCEL-URL/mcp"
+    }
+  }
+}

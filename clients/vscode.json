@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "shipwreck": {
+      "type": "http",
+      "url": "https://YOUR-VERCEL-URL/mcp"
+    }
+  }
+}

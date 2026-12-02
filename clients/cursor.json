@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "shipwreck": {
+      "url": "https://YOUR-VERCEL-URL/mcp"
+    }
+  }
+}
