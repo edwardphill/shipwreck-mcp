@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "shipwreck": {
-      "url": "https://YOUR-VERCEL-URL/mcp"
+      "url": "https://indy-six.vercel.app/mcp"
     }
   }
 }

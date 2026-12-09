@@ -6,13 +6,13 @@ It is the data layer behind [Indy](https://github.com/edwardphill/indy), a map f
 
 ## Connect
 
-Endpoint: `https://YOUR-VERCEL-URL/mcp` (Streamable HTTP, no auth to read)
+Endpoint: `https://indy-six.vercel.app/mcp` (Streamable HTTP, no auth to read)
 
 **Claude (web/desktop):** Settings → Connectors → Add custom connector → paste the URL.
 
 **Claude Code:**
 ```
-claude mcp add --transport http shipwreck https://YOUR-VERCEL-URL/mcp
+claude mcp add --transport http shipwreck https://indy-six.vercel.app/mcp
 ```
 
 **Cursor, VS Code, Claude Desktop config:** see [`clients/`](clients/).
