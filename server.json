@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.edwardphill/shipwreck",
   "title": "Shipwreck MCP",
-  "description": "Search 115,000+ shipwreck and obstruction records worldwide: positions, vessel type, cargo, treasure leads and working notes. Part of Indy.",
-  "version": "1.0.0",
+  "description": "Search 115,000+ wreck and obstruction records worldwide: position, vessel type, cargo, leads, notes.",
+  "version": "1.0.1",
   "websiteUrl": "https://github.com/edwardphill/shipwreck-mcp",
   "repository": {
     "url": "https://github.com/edwardphill/indy",
